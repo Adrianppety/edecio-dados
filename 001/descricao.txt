@@ -1,0 +1,40 @@
+TRABALHO #1 - JOGO DA MEMORIA
+
+Nome do jogo
+Jogo da Memoria
+
+Descricao
+O jogador vira duas cartas por vez em um tabuleiro de 4 linhas por 4
+colunas. Ao encontrar cartas iguais, o par permanece revelado. O jogo
+termina quando os oito pares forem encontrados.
+
+Regras
+- O tabuleiro possui 16 cartas e 8 pares.
+- Em cada jogada, o usuario informa linha e coluna de duas cartas.
+- Se forem iguais, formam um par e continuam visiveis.
+- Se forem diferentes, ficam visiveis por um instante e depois se escondem.
+- O usuario nao pode escolher uma carta que ja foi encontrada.
+
+Pontuacao
+- O jogador comeca com um limite de 1000 pontos.
+- Cada tentativa reduz 25 pontos.
+- Cada segundo de jogo reduz 2 pontos.
+- A pontuacao nunca fica abaixo de zero.
+
+Principais estruturas e funcoes
+- SIMBOLOS: lista com os oito pares de cartas.
+- criar_baralho(): embaralha os simbolos e cria uma matriz 4x4.
+- criar_matriz_visivel(): cria uma matriz 4x4 com "*" representando cartas escondidas.
+- mostrar_tabuleiro(): exibe a matriz na tela.
+- ler_coordenada(): valida linha e coluna informadas pelo usuario.
+- jogar(): controla tentativas, pares encontrados, tempo e pontuacao.
+- salvar_pontuacao(): grava nome e pontuacao em ranking.txt.
+- ler_ranking(): le o arquivo e transforma os dados em uma lista.
+- mostrar_ranking(): ordena os jogadores pela maior pontuacao.
+- menu(): apresenta as opcoes do programa.
+
+Uso de matrizes
+O jogo utiliza listas aninhadas para representar:
+- baralho: simbolos das cartas organizados em linhas e colunas;
+- visivel: estado atual das cartas do tabuleiro;
+- encontrada: indicacao das posicoes cujo par ja foi encontrado.

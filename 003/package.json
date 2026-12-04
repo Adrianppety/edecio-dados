@@ -1,0 +1,12 @@
+{
+  "name": "catalogo-roupas-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API local do trabalho de catalogo de roupas",
+  "scripts": {
+    "api": "json-server --watch db.json --port 3000"
+  },
+  "devDependencies": {
+    "json-server": "0.17.4"
+  }
+}

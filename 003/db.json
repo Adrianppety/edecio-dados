@@ -1,0 +1,92 @@
+{
+  "clothes": [
+    {
+      "id": 1,
+      "name": "Camiseta básica",
+      "category": "Camisetas",
+      "gender": "Unissex",
+      "size": "M",
+      "color": "Preto",
+      "price": 49.9,
+      "stock": 25,
+      "photo_url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Jaqueta jeans",
+      "category": "Jaquetas",
+      "gender": "Feminino",
+      "size": "G",
+      "color": "Azul",
+      "price": 189.9,
+      "stock": 8,
+      "photo_url": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Calça jeans reta",
+      "category": "Calças",
+      "gender": "Masculino",
+      "size": "42",
+      "color": "Azul",
+      "price": 159.9,
+      "stock": 12,
+      "photo_url": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Vestido floral",
+      "category": "Vestidos",
+      "gender": "Feminino",
+      "size": "P",
+      "color": "Verde",
+      "price": 139.9,
+      "stock": 6,
+      "photo_url": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Moletom com capuz",
+      "category": "Moletons",
+      "gender": "Unissex",
+      "size": "GG",
+      "color": "Cinza",
+      "price": 119.9,
+      "stock": 15,
+      "photo_url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 6,
+      "name": "Camiseta estampada",
+      "category": "Camisetas",
+      "gender": "Masculino",
+      "size": "G",
+      "color": "Branco",
+      "price": 69.9,
+      "stock": 18,
+      "photo_url": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 7,
+      "name": "Calça de alfaiataria",
+      "category": "Calças",
+      "gender": "Feminino",
+      "size": "M",
+      "color": "Preto",
+      "price": 179.9,
+      "stock": 10,
+      "photo_url": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": 8,
+      "name": "Jaqueta corta-vento",
+      "category": "Jaquetas",
+      "gender": "Unissex",
+      "size": "M",
+      "color": "Verde",
+      "price": 219.9,
+      "stock": 5,
+      "photo_url": "https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=700&q=80"
+    }
+  ]
+}
